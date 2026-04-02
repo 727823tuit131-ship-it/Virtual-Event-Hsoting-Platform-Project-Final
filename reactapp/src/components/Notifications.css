@@ -1,0 +1,93 @@
+.notifications-page {
+  display: grid;
+  gap: 22px;
+}
+
+.notifications-header {
+  padding: 28px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.84);
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.07);
+}
+
+.notifications-page h1 {
+  font-size: 26px;
+  margin: 0 0 6px;
+  color: #1e293b;
+}
+
+.subtitle {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+.empty {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 24px;
+  border-radius: 20px;
+  text-align: center;
+  color: #64748b;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.notification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.notification-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: white;
+  padding: 14px 18px;
+  border-radius: 18px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  border-left: 6px solid transparent;
+  transition: 0.25s ease;
+}
+
+.notification-card:hover {
+  transform: translateY(-2px);
+}
+
+.notification-card.reminder {
+  border-left-color: #f59e0b;
+  background: #fff7ed;
+}
+
+.notification-card.created {
+  border-left-color: #3b82f6;
+  background: #eff6ff;
+}
+
+.notification-card.joined {
+  border-left-color: #22c55e;
+  background: #ecfdf5;
+}
+
+.notification-card .icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.notification-card .content p {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: #1e293b;
+}
+
+.notification-card .content small {
+  color: #64748b;
+  font-size: 12px;
+}

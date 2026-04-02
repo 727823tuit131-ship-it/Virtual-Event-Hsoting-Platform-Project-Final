@@ -1,0 +1,225 @@
+/* =========================
+   PAGE WRAPPER
+========================= */
+
+.event-details-page {
+  background: #f4f6fb;
+  min-height: 100vh;
+  padding: 30px 20px;
+}
+
+/* =========================
+   BACK BUTTON
+========================= */
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #2563eb;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+/* =========================
+   EVENT CARD
+========================= */
+
+.details-card {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+/* Event Image */
+.event-banner {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Content */
+.details-content {
+  padding: 22px 28px;
+}
+
+/* =========================
+   TITLE + STATUS
+========================= */
+
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.title-row h1 {
+  font-size: 24px;
+  margin: 0;
+}
+
+/* Status Badge */
+.status-badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-badge.upcoming {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.status-badge.live {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.status-badge.completed {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+/* =========================
+   TEXT DETAILS
+========================= */
+
+.details-content p {
+  margin: 8px 0;
+  color: #334155;
+  line-height: 1.5;
+}
+
+/* =========================
+   JOIN BUTTON
+========================= */
+
+.join-btn {
+  margin-top: 16px;
+  padding: 10px 26px;
+  border-radius: 10px;
+  border: none;
+  background: #22c55e;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.join-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* =========================
+   FEEDBACK SECTION
+   (Matches <Feedback />)
+========================= */
+
+.event-details-page > div:last-child {
+  max-width: 900px;
+  margin: 20px auto 0;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 22px 28px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+/* Feedback title */
+.event-details-page > div:last-child h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Rating dropdown */
+.event-details-page > div:last-child select {
+  margin: 6px 0 12px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+/* Textarea */
+.event-details-page > div:last-child textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  outline: none;
+}
+
+.event-details-page > div:last-child textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37,99,235,0.15);
+}
+
+/* Submit button */
+.event-details-page > div:last-child button {
+  margin-top: 10px;
+  padding: 8px 20px;
+  border-radius: 10px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .title-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .details-content {
+    padding: 18px;
+  }
+
+  .event-details-page > div:last-child {
+    padding: 18px;
+  }
+}
+/* STATUS BADGE */
+.status-badge {
+  display: inline-block;
+  margin: 10px 0;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: white;
+}
+
+.status-badge.upcoming {
+  background: #3b82f6;
+}
+
+.status-badge.live {
+  background: #ef4444;
+}
+
+.status-badge.completed {
+  background: #6b7280;
+}
+
+/* LIVE BUTTON */
+.join-btn.live {
+  background: #ef4444;
+}
+
+.join-btn.live:hover {
+  background: #dc2626;
+}

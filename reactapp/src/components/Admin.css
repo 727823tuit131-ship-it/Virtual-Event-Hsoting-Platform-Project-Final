@@ -1,0 +1,61 @@
+.admin-page {
+  display: grid;
+  gap: 24px;
+}
+
+.admin-banner {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
+  padding: 28px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.07);
+}
+
+.admin-banner h1 {
+  margin: 0 0 10px;
+}
+
+.admin-banner p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.7;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-actions .hero-button {
+  min-width: 220px;
+  padding: 16px 22px;
+}
+
+.admin-actions .hero-button.secondary {
+  background: rgba(255, 255, 255, 0.96);
+  color: #1d4ed8;
+  border: 1px solid rgba(37, 99, 235, 0.18);
+  box-shadow: 0 16px 30px rgba(37, 99, 235, 0.08);
+}
+
+.admin-actions .hero-button.secondary:hover {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.admin-actions .hero-button.secondary:focus-visible,
+.admin-actions .hero-button.primary:focus-visible {
+  outline: 3px solid rgba(96, 165, 250, 0.34);
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  .admin-banner {
+    flex-direction: column;
+    align-items: start;
+  }
+}

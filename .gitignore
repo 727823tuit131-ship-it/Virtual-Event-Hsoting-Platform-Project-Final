@@ -1,0 +1,10 @@
+reactapp/node_modules/
+reactapp/build/
+reactapp/test-results.json
+springapp/target/
+springapp/.m2/
+springapp/data/
+.vscode/
+.idea/
+*.log
+.env

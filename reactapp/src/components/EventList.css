@@ -1,0 +1,38 @@
+/* src/components/EventList.css */
+.list-card{
+ width: 760px;
+ background: var(--card-bg);
+ border-radius: 12px;
+ padding: 18px;
+ box-shadow: 0 10px 24px rgba(0,0,0,0.06);
+ margin: 0 auto;
+}
+
+.list-card h2{ margin-top:0; color:#111827; }
+
+.event-card{
+ display:flex;
+ justify-content:space-between;
+ gap: 20px;
+ border:1px solid #eef6fb;
+ padding: 14px;
+ border-radius:10px;
+ margin-bottom:12px;
+ align-items:center;
+}
+
+.event-card h3{ margin:0;color:#0f62fe }
+.event-card .muted{ color:#6b7280; margin:6px 0 10px; }
+
+.event-actions{
+ text-align:right;
+}
+.event-actions button{
+ background: #059669;
+ color: white;
+ border: none;
+ padding: 8px 12px;
+ border-radius:6px;
+ cursor:pointer;
+}
+

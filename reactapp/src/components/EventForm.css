@@ -1,0 +1,51 @@
+.event-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* INPUTS & TEXTAREA */
+.event-form input,
+.event-form textarea {
+  padding: 12px 14px;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  font-family: inherit;
+}
+
+.event-form textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+/* FOCUS EFFECT */
+.event-form input:focus,
+.event-form textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+/* SUBMIT BUTTON */
+.event-form button {
+  margin-top: 10px;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.event-form button:hover {
+  background: #1e40af;
+}
+
+.event-form button:active {
+  transform: scale(0.98);
+}

@@ -1,0 +1,52 @@
+.admin-events {
+  padding: 40px;
+  background: #f4f6fb;
+  min-height: calc(100vh - 70px);
+}
+
+.admin-events h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+/* LIST */
+.admin-event-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* CARD */
+.admin-event-card {
+  background: white;
+  border: 1.5px solid #93c5fd;
+  border-radius: 12px;
+  padding: 14px 18px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* TITLE */
+.admin-event-card span {
+  font-size: 15px;
+  color: #0f172a;
+  font-weight: 500;
+}
+
+/* DELETE BUTTON */
+.admin-delete-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.admin-delete-btn:hover {
+  background: #dc2626;
+}
